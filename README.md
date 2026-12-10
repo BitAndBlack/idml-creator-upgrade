@@ -11,7 +11,7 @@
 
 # Bit&Black IDML-Creator Upgrade
 
-Rector migration rules for upgrading applications to Bit&Black IDML-Creator 6.0.
+Rector migration rules for upgrading applications to [Bit&Black IDML-Creator](https://www.idml.dev/en/idml-creator-php.html) 6.0.
 
 ## Usage
 
